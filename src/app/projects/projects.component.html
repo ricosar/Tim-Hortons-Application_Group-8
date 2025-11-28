@@ -1,0 +1,169 @@
+<!-- <div [ngClass]="{ 'dark-mode': darkMode, 'light-mode': !darkMode }" class="project-container">
+  <mat-card class="project-card" *ngFor="let project of projects">
+    <mat-card-header>
+      <mat-card-title>{{project.title}}</mat-card-title>
+      <mat-card-subtitle>{{project.subtitle}}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image [src]="project.image" alt="{{ project.title }}">
+    <mat-card-content>
+      <p>{{project.description}}</p>
+    </mat-card-content>
+  </mat-card>
+</div> -->
+
+
+
+<input
+  type="text"
+  [ngModel]="searchTerm()"
+  (ngModelChange)="searchTerm.set($event)"
+  placeholder="Search projects by title..."
+  class="search-box"
+/>
+
+
+<div class="project-grid">
+  <mat-card *ngFor="let project of filteredProjects()" class="project-card">
+    <img mat-card-image [src]="project.image" alt="{{ project.title }}" />
+    <mat-card-title>{{ project.title }}</mat-card-title>
+    <mat-card-subtitle>{{ project.subtitle }}</mat-card-subtitle>
+    <mat-card-content>
+      <p>{{ project.description }}</p>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-button (click)="toggleLike(project.id)">
+        <mat-icon>
+          {{ isLiked(project.id) ? 'favorite' : 'favorite_border' }}
+        </mat-icon>
+        Like
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>
+
+
+
+
+
+
+
+
+<!-- <mat-card>
+  <mat-card-header>
+    <div mat-card-avatar class="project-card"></div>
+     <mat-card-title>Photography</mat-card-title>
+    <mat-card-subtitle>nature</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <img mat-card-image src="public\assets\images\nature .jpg" alt="" width="150">
+    <p></p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button> </button>
+  </mat-card-actions>
+
+  <mat-card-footer>
+  </mat-card-footer>
+</mat-card> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <mat-card>
+  <mat-card-header>
+    <div mat-card-avatar class=""></div>
+     
+    <mat-card-title>Pets</mat-card-title>
+    <mat-card-subtitle>chicks </mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <img mat-card-image src="public\assets\images\chicks image .jpg" alt="" width="150">
+    <p></p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button> </button>
+  </mat-card-actions>
+
+  <mat-card-footer>
+  </mat-card-footer>
+</mat-card>
+
+<mat-card>
+  <mat-card-header>
+    <div mat-card-avatar class=""></div>
+    
+    <mat-card-title>Cooking</mat-card-title>
+    <mat-card-subtitle>Nachos </mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <img mat-card-image src="public\assets\images\cooking imagee .jpg" alt="" width="150">
+    <p></p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button> </button>
+  </mat-card-actions>
+
+  <mat-card-footer>
+  </mat-card-footer>
+</mat-card>
+
+<mat-card>
+  <mat-card-header>
+    <div mat-card-avatar class=""></div>
+     
+    <mat-card-title>fashion</mat-card-title>
+    <mat-card-subtitle> bags</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <img mat-card-image src="public\assets\fashion bags.jpg" alt="" width="150">
+    <p></p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button> </button>
+  </mat-card-actions>
+
+  <mat-card-footer>
+  </mat-card-footer>
+</mat-card>
+
+
+<mat-card>
+  <mat-card-header>
+    <div mat-card-avatar class=""></div>
+   
+    <mat-card-title>games</mat-card-title>
+    <mat-card-subtitle>fortnite </mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content>
+    <img mat-card-image src="public/assets/fortnite game s.jpg" alt="" width="150">
+    <p></p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button mat-button> </button>
+  </mat-card-actions>
+
+  <mat-card-footer>
+  </mat-card-footer>
+</mat-card> -->

@@ -1,0 +1,12 @@
+<!-- <header>
+      <h2>{{ name }}</h2>
+      <h4>{{ role }}</h4>
+      <h4>{{ motto }}</h4>
+    </header> -->
+<header [ngClass]="{ 'dark-header': darkMode, 'light-header': !darkMode }">
+  <h2>{{ name }}</h2>
+  <h4>{{ role }}</h4>
+  <h4>{{ motto }}</h4>
+
+
+</header>

@@ -1,0 +1,27 @@
+<!-- 
+<h2>Contact Me Here:</h2>
+<ul>
+    <li><a href="https://www.Instagram.com/in/nabia-mahmood7">Instagram</a></li>
+    <li><a href="https://www.linkedin.com/in/nabia-mahmood/">LinkedIn</a></li>
+</ul> -->
+
+
+<form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="contact-form" [ngClass]="{ 'dark-contact': darkMode, 'light-contact': !darkMode }">
+  <mat-form-field appearance="fill">
+    <mat-label>Name</mat-label>
+    <input matInput formControlName="name" required>
+    <mat-error *ngIf="contactForm.get('name')?.hasError('required')">Name is required</mat-error>
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+    <mat-label>Email</mat-label>
+    <input matInput formControlName="email" required>
+    <mat-error *ngIf="contactForm.get('email')?.hasError('required')">Email is required</mat-error>
+    <mat-error *ngIf="contactForm.get('email')?.hasError('email')">Invalid email</mat-error>
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+    <mat-label>Comment</mat-label>
+    <textarea matInput formControlName="comment" required></textarea>
+    <mat-error *ngIf="contactForm.get('comment')?.hasError('required')">Comment is required</mat-error>
+  </mat-form-field>
+  <button mat-raised-button color="primary" type="submit">Submit</button>
+</form>

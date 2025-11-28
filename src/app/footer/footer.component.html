@@ -1,0 +1,35 @@
+<!-- <mat-tootlbar color="accent">
+    <ul>
+        <li>
+            {{technologies}}
+        </li>
+    </ul>
+</mat-tootlbar> -->
+<!-- <mat-toolbar color="accent" class="footer-toolbar">
+  <span>List ofTechnologies</span>
+  <ul class="tech-list">
+    <li *ngFor="let tech of technologies">{{ tech }}</li>
+  </ul>
+</mat-toolbar> -->
+
+
+
+<!-- 
+<h3>List of Technologies:</h3>
+<ul>
+    <li>Angular</li>
+    <li>Angular Material</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>typescript</li>
+</ul> -->
+
+<h3>List of Technologies:</h3>
+<ul>
+  <li *ngFor="let tech of technologies">{{ tech }}</li>
+</ul>
+
+<p [ngClass]="{ 'dark-footer': darkMode, 'light-footer': !darkMode }">
+  Made by: {{ name }}
+</p>
+

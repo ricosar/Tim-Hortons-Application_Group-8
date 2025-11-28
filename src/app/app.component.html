@@ -1,0 +1,123 @@
+<!-- <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<app-header></app-header>
+<app-footer></app-footer>
+<app-about></app-about>
+<app-projects [projects]="projects" [darkMode]="darkMode"></app-projects>
+<app-contact></app-contact> -->
+
+
+<!-- <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+<app-header 
+  [name]="name" 
+  [role]="role" 
+  [motto]="motto" 
+  [darkMode]="darkMode">
+</app-header>
+
+
+<div [ngClass]="darkMode ? 'dark-mode' : 'light-mode'">
+  <div class="app-container">
+    <app-header 
+      [name]="name" 
+      [role]="role" 
+      [motto]="motto" 
+      [darkMode]="darkMode">
+    </app-header>
+
+    <nav class="main-nav">
+      <a routerLink="/">Home</a> |
+      <a routerLink="/about">About</a> |
+      <a routerLink="/contact">Contact</a>
+    </nav>
+
+    <router-outlet></router-outlet>
+
+    <app-footer 
+      [name]="name" 
+      [technologies]="technologies" 
+      [darkMode]="darkMode">
+    </app-footer>
+
+    <label style="display:block; margin:24px 0 0 0; text-align:right;">
+      <input type="checkbox" [(ngModel)]="darkMode" />
+      Dark Mode
+    </label>
+  </div>
+</div>
+
+
+<!-- <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+<app-header 
+  [name]="name" 
+  [role]="role" 
+  [motto]="motto" 
+  [darkMode]="darkMode">
+</app-header>
+
+<app-about></app-about>
+
+<app-projects 
+  [projects]="projects" 
+  [darkMode]="darkMode">
+</app-projects>
+
+<app-contact 
+  [socials]="socials" 
+  [darkMode]="darkMode">
+</app-contact>
+
+<app-footer 
+  [name]="name" 
+  [technologies]="technologies" 
+  [darkMode]="darkMode">
+</app-footer>
+<label>
+  <input type="checkbox" [(ngModel)]="darkMode" />
+  Dark Mode
+</label>
+
+<nav class="main-nav">
+  <a routerLink="/">Footer</a> |
+  <a routerLink="/about">About</a> |
+  <a routerLink="/contact">Contact</a>
+</nav>
+<router-outlet> </router-outlet> -->
+<!-- Google Material Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+
+<app-header 
+  [name]="name" 
+  [role]="role" 
+  [motto]="motto" 
+  [darkMode]="darkMode">
+</app-header>
+
+
+<nav class="main-nav">
+  <a routerLink="/">Home</a> |
+  <a routerLink="/projects">Projects</a> |
+  <a routerLink="/about">About</a> |
+  <a routerLink="/contact">Contact</a>
+</nav>
+
+
+
+<label>
+  <input type="checkbox" [(ngModel)]="darkMode" />
+  Dark Mode
+</label>
+
+
+<router-outlet></router-outlet>
+
+
+<app-footer 
+  [name]="name" 
+  [technologies]="technologies" 
+  [darkMode]="darkMode">
+</app-footer>
